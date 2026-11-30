@@ -1,7 +1,7 @@
 body { 
 position: relative;margin:2px;
 }
-body::before {
+body::after {
   content: "";
   position:absolute;
   top:0;
@@ -12,6 +12,7 @@ background-repeat: no-repeat;
 background-position: center;
 background-attachment: fixed;
 background-size: cover; 
+background-image: url("./images/lampi.jpg");
 opacity: 0.4;
 z-index: -1;
 margin: 2px;
@@ -21,7 +22,7 @@ h1 {
    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
    text-shadow: 2px 2px 4px rgba(2, 43, 41, 0.8);
    margin:0;
-   padding:0;
+   padding: 4px;;
       }
 h2 {
   color: #171801;

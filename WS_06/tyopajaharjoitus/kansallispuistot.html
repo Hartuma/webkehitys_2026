@@ -1,41 +1,46 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Kansallispuistot</title>
-    <link rel="stylesheet" href="./style.css" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  </head>
-</html>
-<title>Tuovin ensimmäinen html-sivu</title>
-<link rel="stylesheet" href="./style.css" />
-<!-- Tässä on viittaus ulkoiseen tyylitiedostoon, jonne kaikki tyylittelyt tulevat. -->
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta
-  name="description"
-  content="Tuovin ensimmäinen responsiivinen html-sivu"
-/>
-<body>
-  <div>
-    <div class="responsive-box">
-      <!-- Tässä on yhdistetty responsiiviselle alueelle sivun otsikko-->
-      <h1>Tervetuloa sivulle!</h1>
-    </div>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+ <link rel="stylesheet" href="./style.css" />
+</head>
+  <body>
+    <h1>Suomen kansallispuistot</h1>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/">
+  <img src="./images/Tuovin logo.jpg" alt="Tuovin logo" width="30" height="30" class="d-inline-block align-text-top">Tuovin blogi
+</a>
   </div>
-  <header>
-    <h1>Kansallispuistot retkeilyyn, ulkoiluun ja luonnon suojeluun </h1>
-    <nav class="responsive-nav">
-      <button class="menu-toggle">☰ Menu</button>
-      <ul class="nav-list">
-        <li><a href="./index.html">Koti</a></li>
-        <li><a href="./Retkeily.html">Retkeily</a></li>
-        <li><a href="./kansallispuistot.html">Kansallispuistot</a></li>
-        <li><a href="./muut_harrastukset.html">Muut harrastukset</a></li>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Koti</a>
+        </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Sivut
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./Retkeily.html">Retkeily</a></li>
+            <li><a class="dropdown-item" href="./kansallispuistot.html">Kansallispuistot</a></li>
+            <li><a class="dropdown-item" href="./muut_harrastukset.html">Muut harrastukset</a></li>
+                      </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Estetty</a>
+        </li>
       </ul>
+      </div>
     </nav>
-  </header>
-  <img
+    <img
     src="./images/Tuovi_eräpirkko.png"
     alt="Kuva Tuovista seisomasssa kalliolla lammen rannalla"
     class="filter-image"
@@ -76,8 +81,6 @@
   </div>
   <div>
     <div id="Kansallispuistot"></div>
-    <div class="animation-box">Kansallispuistot yheiset luontoaarteemme</div>
-    <!--Tässä main osiossa on teksti, jossa on tyylittelyä ja mediaelementti, viittaus-->
     <blockquote cite="https://www.luontoon.fi/fi/artikkelit/kansallispuistot">
       Kansallispuistot ovat suuria luonnonsuojelualueita, joiden tehtävänä on
       säilyttää luonnon monimuotoisuus ja tarjota vierailijoille mahdollisuus
@@ -140,3 +143,4 @@
     </div>
   </div>
 </body>
+</html>
