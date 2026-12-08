@@ -22,11 +22,4 @@ p {
   line-height: 1.5;
   color: #333;
   margin-bottom: 1rem;
-
-  #container-border {
-  border: 1px solid #a42d2d;
-  padding: 1rem;
-  border-radius: 5px;
-  background-color: rgba(146, 22, 22, 0.8);
-}
 }
