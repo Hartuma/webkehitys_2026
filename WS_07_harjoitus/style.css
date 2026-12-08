@@ -17,12 +17,33 @@ opacity: 0.4;
 z-index: -1;
 margin: 2px;
 }				
+
+h1 {
+   color: hsl(246, 91%, 50%);
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   text-shadow: 2px 2px 4px rgba(2, 43, 41, 0.8);
+   margin:0;
+   padding: 4px;;
+      }
+h2 {
+  color: #171801;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(13, 167, 162, 0.8);}
+    
+  h3 {
+  color: #171801;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(13, 167, 162, 0.8);}
+h4 {
+  color: #171801;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(13, 167, 162, 0.8);}
 p {
-  font-size: 1.4rem;
-  line-height: 1.5;
-  color: #333;
-  margin-bottom: 1rem;
-}
+      color: rgb(1, 14, 3);
+      font-size: 1.5em;
+    }
+
+
     .transition-button {
         background-color: lightblue;
         padding: 10px 20px;
