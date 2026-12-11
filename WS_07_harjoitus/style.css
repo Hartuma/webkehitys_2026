@@ -38,6 +38,11 @@ h4 {
   color: #171801;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     ;}
+h5 {
+  color: #171801;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    ;}
+
 p {
       color: rgb(1, 14, 3);
       font-size: 1.25rem;
