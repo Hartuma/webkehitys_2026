@@ -18,6 +18,7 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
+    <!--Header-osio, jossa navigointi kuten kotisivulla-->
     <header>
       <nav
         class="navbar navbar-expand-lg navbar-dark"
@@ -49,7 +50,12 @@
           <div class="collapse navbar-collapse" id="navbarNavDropdown">
             <ul class="navbar-nav">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="./index.html">Koti</a>
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="./index.html"
+                  >Koti</a
+                >
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="./kirjoittaja.html">Kirjoittaja</a>
@@ -58,7 +64,9 @@
                 <a class="nav-link" href="./retkeily.html">Retkeily</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="./Kansallispuistot.html">Kansallispuistot</a>
+                <a class="nav-link" href="./Kansallispuistot.html"
+                  >Kansallispuistot</a
+                >
               </li>
             </ul>
             <form class="hstack gap-2" role="search">
@@ -76,10 +84,12 @@
         </div>
       </nav>
     </header>
+    <!--Container lauyout raameilla-->
     <div class="grid-container">
       <div class="container border" id="container-border">
         <div class="row align-items-start center" style="height: 100px"></div>
         <h1>Retkeily</h1>
+        <!--responsiivinen kontti, jonka sisään sisältö tulee-->
         <div class="responsive.container">
           <p></p>
           <p>
@@ -91,6 +101,7 @@
             vuokratuvassa tai vaikka mökissä.
           </p>
         </div>
+        <!--Cards containerin sisällä, kolme samankokoista, responsiivinen.-->
         <div class="container">
           <div class="row">
             <div class="col-sm-4">
@@ -136,44 +147,51 @@
         <p>Askel askeleelta, näin aloitat retkeilyn.</p>
         <div class="steps">
           <div class="step">
-            <h3>Valitse retkeilytapa</h3>
+            <h3>1.Valitse retkeilytapa</h3>
             <p>
               Päiväretki vai yönyli? Aloita lyhyistä, helpoista merkityistä
               reiteistä ja pidennä retkiäsi askel askeleelta.
             </p>
           </div>
           <div class="step">
-            <h3>Hanki perusvarusteet</h3>
+            <h3>2.Hanki perusvarusteet</h3>
             <p>
               Reppu on välttämätön päiväretkille. Pakkaa mukaan ainakin
               vesipullo, termospullo, eväät, pieni EA-pakkaus, tulitikut,
               otsalamppu (pimeää varten), istuinalus, muovipussi roskia varten,
               wc-paperia. Taukoja varten lisäkerros vaatetusta, riippuen kuinka
               vilukissa olet. Yönyli retkille ja vaelluksille tarvitset rinkan.
-              Vaelluskengät ja kerrosperiaatteen mukaiset vaatteet. Trangia tai
-              kaasukeitin ruoan laittoa varten. Majoittuminen: teltta, laavu,
-              riippukeinu tai majoituspaikat esim autiotuvat tai vuokratuvat.
-              Varusteita ei tarvitse ostaa kerralla, lainaa ja kokeile tai
-              vuokraa.
+              Vaelluskengät ja kerrosperiaatteen mukaiset vaatteet on syytä
+              olla. Trangia tai kaasukeitin ruoan laittoa varten mikäli halut
+              valmistaa ruokaa. Riippuen miten majoitut tarvitset
+              ainakin makuupussin ja alustan. Jos et majoitu mökissä,
+              autiotuvassa, varaustuvassa tai laavulla, tarvitset teltan,
+              riippukeinun tai louen.
             </p>
           </div>
           <div class="step">
-            <h3>Suunnistus ja turvallisuus</h3>
+            <h3>3.Opettele suunnistamaan ja huolehdi turvallisuudesta</h3>
             <p>
-              Kartta ja kompassi. Puhelimeen voit ladata karttasovelluksen. Huomaa kuitenkin, ettei verkko välttämättä toimi joka paikassa. Vaelluksia varten on hyvä ladata GPS-sovellukset tai hankkia ihan GPS laite. Sääennuste on syytä katsoa etukäteen ja laatia reittisuunnitelma. Kerro reittisuunnitelmasta aina jollekkin.
+              Kartta ja kompassi on välttämätön merkittyjen reittien ulkopuolella. Opettele suunnistamaan. Puhelimeen voit myös ladata karttasovelluksen.
+              Huomaa kuitenkin, ettei verkko välttämättä toimi joka paikassa.
+              Vaelluksia varten on hyvä hankkia ihan
+              GPS laite. Sääennuste on syytä katsoa etukäteen ja laatia
+              reittisuunnitelma. Kerro reittisuunnitelmasta aina jollekkin.
             </p>
           </div>
           <div class="step">
-            <h3>Etsi reittejä</h3>
+            <h3>4. Etsi reittejä</h3>
             <p>
-              Reittejä löytyy useilta nettisivuilta, esimerkiksi 
-              Luontoon.fi, Retkikartta.fi, Outdooractive.fi. Kuntien ja
-              kaupunkien omilta sivuilta löytyy myös kuvaukset huolletuista
-              retkeilyreiteistä. Retkeilystä ja erilaisista vaellusreiteistä on myös kirjoitettu paljon kirjoja. Hyviä vinkkejä voi myös saada podcasteista ja Facebookin erilaisista retkiryhmistä.
+              Reittejä löytyy useilta nettisivuilta, esimerkiksi Luontoon.fi,
+              Retkikartta.fi, Outdooractive.fi. Kuntien ja kaupunkien omilta
+              sivuilta löytyy myös kuvaukset huolletuista retkeilyreiteistä.
+              Retkeilystä ja erilaisista vaellusreiteistä on myös kirjoitettu
+              paljon kirjoja. Hyviä vinkkejä voi myös saada podcasteista ja
+              Facebookin erilaisista retkiryhmistä.
             </p>
           </div>
           <div class="step">
-            <h3>Harjoittele ja hanki kokemuksia</h3>
+            <h3>5. Harjoittele ja hanki kokemuksia</h3>
             <p>
               Seurat ja yhdistykset tarjoavat opastusta ja erilaisia kursseja
               turvalliseen alkuun. Mene mukaan järjestetyille retkille. Älä
@@ -183,47 +201,54 @@
             </p>
           </div>
         </div>
+        <!--Alert, info-->
         <div class="alert alert-info">
           <strong>Vinkki!</strong> Retkeilyyn ei tarvitse hankkia kalliita
-          varusteita. Lainaa ystävältä tai kokeile vuokraamalla, osta käytettynä. Tärkeintä on
-          päästä liikkeelle!
+          varusteita. Lainaa ystävältä tai kokeile vuokraamalla, osta
+          käytettynä. Tärkeintä on päästä liikkeelle!
         </div>
- <div class="row">
-  <div class="col-sm-4">
-    <img
-                src="./images/Ohjeet_tunturiin.jpg"
-                class="d-block w-100 img-fluid"
-                alt="Tunturivaeltajan ohjeet">
-  </div>
-  <div class="col-sm-8"> 
-<h2>Retkietiketti, retkeile vastuullisesti</h2>
-          <p>
-            Kootut ohjeet retkeilijän muistilistana. Lähde:
-            <a href="https://www.luontoon.fi/fi/lajit/retkeily-ja-ulkoilu/etiketti" target="_blank" rel="noopener"
-              >Retkietiketti</a
-            >
-          </p>
-                <ul class="list">
-          <li>Pysy poluilla ja reiteillä.</li>
-          <li>Majoitu hyväksyttyihin paikkoihin.</li>
-          <li>Ota kaikki jätteet mukanasi ja vie ne pois. Lajittele.</li>
-          <li>Tee tulta vain nuotiopaikoille ja sammuta tuli huolella.</li>
-          <li>Tarkista onko alueella voimassa maastopalovaroitus.</li>
-          <li>Kunnioita muita retkeilijöitä ja luontoa.</li>
-          <li>Pidä lemmikit kytkettynä.</li>
-          <li>Älä häiritse eläimiä tai vaurioita kasveja.</li>
-          <li>Noudata paikallisia sääntöjä ja kieltoja.</li>
-        </ul>
+        <!--Kaksi saraketta, joista toinen on leveämpi-->
+        <div class="row">
+          <div class="col-sm-4">
+            <img
+              src="./images/Ohjeet_tunturiin.jpg"
+              class="d-block w-100 img-fluid"
+              alt="Tunturivaeltajan ohjeet"
+            />
+          </div>
+          <div class="col-sm-8">
+            <h2>Retkietiketti, retkeile vastuullisesti</h2>
+            <p>
+              Kootut ohjeet retkeilijän muistilistana. Lähde:
+              <a
+                href="https://www.luontoon.fi/fi/lajit/retkeily-ja-ulkoilu/etiketti"
+                target="_blank"
+                rel="noopener"
+                >Retkietiketti</a
+              >
+            </p>
+            <!--Pseudolista-->
+            <ul class="pseudolist">
+              <li>Pysy poluilla ja reiteillä.</li>
+              <li>Majoitu hyväksyttyihin paikkoihin.</li>
+              <li>Ota kaikki jätteet mukanasi ja vie ne pois. Lajittele.</li>
+              <li>Tee tulta vain nuotiopaikoille ja sammuta tuli huolella.</li>
+              <li>Tarkista onko alueella voimassa maastopalovaroitus.</li>
+              <li>Kunnioita muita retkeilijöitä ja luontoa.</li>
+              <li>Pidä lemmikit kytkettynä.</li>
+              <li>Älä häiritse eläimiä tai vaurioita kasveja.</li>
+              <li>Noudata paikallisia sääntöjä ja kieltoja.</li>
+            </ul>
+          </div>
         </div>
-  </div>
-</div>
-     <footer class="bg-light text-light py-3">
-      <div class="container text-center">
-        <p class="mb-0">
-          &copy; 2026 Täältä Horisonttiin. Kaikki oikeudet pidätetään.
-        </p>
       </div>
-    </footer>
+      <footer class="bg-light text-light py-3">
+        <div class="container text-center">
+          <p class="mb-0">
+            &copy; 2026 Täältä Horisonttiin. Kaikki oikeudet pidätetään.
+          </p>
+        </div>
+      </footer>
     </div>
   </body>
 </html>
